@@ -32,6 +32,18 @@ The full experimental workspace may include large local artifacts under:
 
 These artifacts are intentionally excluded from normal Git tracking because they are generated data, contain hundreds of thousands of files, and include files larger than GitHub's regular 100 MiB file limit. Keep them in the same relative locations when reproducing experiments locally.
 
+The preprocessed `pdata/` dataset archive is available on Google Drive:
+
+https://drive.google.com/file/d/1kulZcxIxZtfi_JpOSWMGOHc_y6MxZlvh/view?usp=sharing
+
+Archive details:
+
+- File name: `pdata.zip`
+- Size: approximately 899 MiB
+- SHA-256: `6dfc35e4a8e5d68d7da288817f3f2f0a1ac13b0f4e9b257494df2372788e7e91`
+
+Download and extract the archive at the repository root so that the project contains `pdata/`.
+
 The STOPKU index base path can be overridden with:
 
 ```bash
