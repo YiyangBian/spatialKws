@@ -1,0 +1,22 @@
+# Operating system files
+.DS_Store
+
+# IDE metadata
+.idea/
+.vscode/
+*.iml
+
+# Maven build output
+target/
+
+# Java build artifacts
+*.class
+
+# Large local datasets and generated experimental indexes
+pdata/
+src/main/java/STOPKU/indexing*mc*/
+SQB-index/
+
+# Local archives and logs
+src/main/java/UASK-code.tar.gz
+*.log
